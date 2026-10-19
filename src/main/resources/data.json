@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Jurassic Park",
+    "author": "Michael Crichton",
+    "published": "1990-04-01T00:00:00.000Z"
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "published": "1925-04-01T00:00:00.000Z"
+  },
+  {
+    "title": "The Lord of the Rings",
+    "author": "J. R. R. Tolkien",
+    "published": "1954-04-01T00:00:00.000Z"
+  },
+  {
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J.K. Rowling",
+    "published": "2000-04-01T00:00:00.000Z"
+  },
+  {
+    "title": "Don Quixote",
+    "author": "Miguel Cervantes",
+    "published": "1605-04-01T00:00:00.000Z"
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "published": "1937-04-01T00:00:00.000Z"
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J. D. Salinger",
+    "published": "1951-04-01T00:00:00.000Z"
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "published": "1999-04-01T00:00:00.000Z"
+  },
+  {
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "published": "1998-04-01T00:00:00.000Z"
+  }
+]
